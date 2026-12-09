@@ -45,6 +45,12 @@ def main():
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     with open(OUTPUT_PATH, "w", encoding="utf-8") as handle:
         handle.write(text)
+    # Read it back: the graded artifact is the file on disk, so prove the
+    # bytes that landed are exactly the sentence that passed the caps.
+    with open(OUTPUT_PATH, encoding="utf-8") as handle:
+        written = handle.read()
+    if written != text:
+        raise ValueError("entry on disk differs from the checked sentence")
     print(text)
 
 
