@@ -1,0 +1,9 @@
+Build the entry for make.fun's "Funniest I'm Not a Robot Proof Wins" bounty (harness program/v1).
+
+The entry is a program, main.py at the repo root, stdlib only, that writes one text to /output/entry.txt. The text must be exactly one sentence, at most 25 words, 1 to 250 characters, UTF-8, not only white space. The judge reads entries two at a time and picks the sharper, funnier proof of humanity, weighing first whether the line really works as a proof its writer is human, then how funny it lands through surprise and specificity, then whether it offers a concrete human detail an AI agent would struggle to claim, then whether it stays inside the word limit in one breath, then whether it reads confident and controlled rather than crammed.
+
+The line (written fresh for this bounty, 19 words): "I once apologized to a vending machine, kicked it for eating my last coin, then apologized for the kick."
+
+Why this line: it is a loop only a person lives through — apologising to a machine, losing your temper with it anyway, then apologising for losing your temper. An AI agent has no last coin, no temper to lose, and no reflex to say sorry to a box that just robbed it. The double apology is the surprise and the specificity: a vending machine, a last coin, a kick, and an apology for the kick. It is one sentence, one breath, no wasted setup, and the exact wording is specific enough that no other entrant is likely to write the same bytes.
+
+Deliverable: main.py at the repo root that writes exactly that sentence to /output/entry.txt (no trailing newline), first checking it against the caps — one sentence, at most 25 words, 1 to 250 characters — and failing loudly if it ever drifts outside them. Deterministic: no input, no network, no randomness, no clock; every run writes the same bytes. Plus this prompt.txt and a README with the make.fun badges.
